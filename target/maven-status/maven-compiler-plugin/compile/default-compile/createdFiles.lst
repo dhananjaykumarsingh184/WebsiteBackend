@@ -1,0 +1,17 @@
+com\newpopularjewellers\jewelryapi\repository\CategoryRepository.class
+com\newpopularjewellers\jewelryapi\controller\CategoryController.class
+com\newpopularjewellers\jewelryapi\dto\ProductDto.class
+com\newpopularjewellers\jewelryapi\dto\CategoryDto.class
+com\newpopularjewellers\jewelryapi\mapper\ProductMapper.class
+com\newpopularjewellers\jewelryapi\JewelryApiApplication.class
+com\newpopularjewellers\jewelryapi\model\Product.class
+com\newpopularjewellers\jewelryapi\config\CorsConfig.class
+com\newpopularjewellers\jewelryapi\controller\ProductController.class
+com\newpopularjewellers\jewelryapi\repository\ProductRepository.class
+com\newpopularjewellers\jewelryapi\dto\Views$Internal.class
+com\newpopularjewellers\jewelryapi\dto\Views$Public.class
+com\newpopularjewellers\jewelryapi\dto\Views.class
+com\newpopularjewellers\jewelryapi\mapper\CategoryMapper.class
+com\newpopularjewellers\jewelryapi\service\ProductService.class
+com\newpopularjewellers\jewelryapi\service\CategoryService.class
+com\newpopularjewellers\jewelryapi\model\Category.class
